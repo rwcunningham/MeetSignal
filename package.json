@@ -1,0 +1,41 @@
+{
+  "name": "hallway-serendipity-engine",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@progress/kendo-drawing": "1.21.2",
+    "@progress/kendo-react-buttons": "^10.2.0",
+    "@progress/kendo-react-charts": "^10.2.0",
+    "@progress/kendo-react-data-tools": "^10.2.0",
+    "@progress/kendo-react-dateinputs": "^10.2.0",
+    "@progress/kendo-react-dialogs": "^10.2.0",
+    "@progress/kendo-react-dropdowns": "^10.2.0",
+    "@progress/kendo-react-form": "^10.2.0",
+    "@progress/kendo-react-grid": "^10.2.0",
+    "@progress/kendo-react-indicators": "^10.2.0",
+    "@progress/kendo-react-inputs": "^10.2.0",
+    "@progress/kendo-react-intl": "^10.2.0",
+    "@progress/kendo-react-labels": "^10.2.0",
+    "@progress/kendo-react-layout": "^10.2.0",
+    "@progress/kendo-react-popup": "^10.2.0",
+    "@progress/kendo-react-progressbars": "^10.2.0",
+    "@progress/kendo-react-scheduler": "^10.2.0",
+    "@progress/kendo-svg-icons": "^4.0.0",
+    "@progress/kendo-theme-default": "^10.2.0",
+    "hammerjs": "^2.0.8",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.11"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-basic-ssl": "^1.2.0",
+    "@vitejs/plugin-react": "^4.3.4"
+  }
+}
